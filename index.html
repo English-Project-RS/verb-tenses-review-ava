@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Verb Tenses Review – Ava</title>
+<style>
+:root{--card:#ffffff;--ink:#1b2033;--muted:#64708a;--line:#e3e7f1;--soft:#f3f5fb;--ok:#168a4a;--okbg:#dff5e8;--bad:#c62828;--badbg:#fde7e7;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--card:#1a1f31;--ink:#eef1fb;--muted:#a3adc6;--line:#2c3350;--soft:#232a42;--ok:#5fdc90;--okbg:#14301f;--bad:#ff8c8c;--badbg:#3b1b1b;color-scheme:dark}}
+:root[data-theme="dark"]{--card:#1a1f31;--ink:#eef1fb;--muted:#a3adc6;--line:#2c3350;--soft:#232a42;--ok:#5fdc90;--okbg:#14301f;--bad:#ff8c8c;--badbg:#3b1b1b;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{--c:#4f46e5;--d:#ec4899;display:flex;flex-direction:column;background:linear-gradient(135deg,var(--c),var(--d));color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;transition:background .4s}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:16px;min-height:0}
+.slide{width:100%;max-width:980px;max-height:100%;overflow:auto;background:var(--card);border-radius:26px;box-shadow:0 24px 60px rgba(0,0,0,.28);padding:0;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 26px;background:linear-gradient(135deg,var(--c),var(--d));color:#fff}
+.tag{font-weight:700;letter-spacing:.08em;font-size:.78rem;text-transform:uppercase}
+.pill{background:rgba(255,255,255,.22);border-radius:999px;padding:3px 12px;font-size:.8rem;font-weight:600}
+.body{padding:22px 26px 26px}
+h1{font-size:clamp(1.8rem,5vw,3rem);line-height:1.1;margin:0 0 10px}
+h2{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.15;margin:0 0 6px}
+.use{color:var(--muted);font-size:1.05rem;margin:0 0 18px}
+.forms{display:grid;gap:10px;margin-bottom:16px}
+.row{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:14px;padding:12px 16px;font-size:1.1rem}
+.row b.k{flex:none;min-width:58px;text-align:center;color:#fff;background:var(--c);border-radius:10px;padding:2px 8px;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{background:var(--soft);border-radius:999px;padding:4px 12px;font-size:.88rem;color:var(--muted)}
+.chip.s{color:var(--c);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
+.tile{border:0;text-align:left;font:inherit;color:#fff;border-radius:16px;padding:16px;cursor:pointer;background:linear-gradient(135deg,var(--c),var(--d));font-weight:700;font-size:1.05rem}
+.tile small{display:block;font-weight:500;opacity:.9;margin-top:2px}
+ol{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+li{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--soft);border-radius:14px;padding:10px 14px;font-size:1.12rem}
+li .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--c);color:#fff;font-size:.85rem;font-weight:700;display:grid;place-items:center}
+input{font:inherit;padding:2px 10px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);text-align:center;max-width:100%}
+input:focus{outline:none;border-color:var(--c)}
+input.ok{border-color:var(--ok);background:var(--okbg)}
+input.bad{border-color:var(--bad);background:var(--badbg)}
+.h{font-size:.8rem;color:var(--muted);background:var(--card);border-radius:999px;padding:1px 9px}
+.a{color:var(--ok);font-weight:700;font-size:.9rem}
+.act{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.act button{font:inherit;font-weight:600;border-radius:12px;padding:9px 18px;border:2px solid var(--c);background:var(--c);color:#fff;cursor:pointer}
+.act button.s{background:transparent;color:var(--c)}
+.sc{font-weight:700}
+.lk{margin-top:16px}
+.lk a{display:inline-block;margin:4px 6px 0 0;font-size:.88rem;color:var(--c);border:1px solid var(--line);border-radius:10px;padding:5px 10px;text-decoration:none;font-weight:600}
+footer{padding:4px 16px 16px;color:#fff}
+.bar{height:5px;background:rgba(255,255,255,.3);border-radius:9px;overflow:hidden;margin:0 auto 10px;max-width:980px}
+.bar i{display:block;height:100%;background:#fff;width:0;transition:width .3s}
+.nav{display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto}
+.nav button{font:inherit;font-weight:700;color:#fff;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.5);border-radius:12px;padding:9px 20px;cursor:pointer}
+.nav button:disabled{opacity:.35;cursor:default}
+@media (max-width:560px){.top,.body{padding-left:16px;padding-right:16px}li{font-size:1.02rem}}
+</style>
+</head>
+<body>
+<main><div id="app" style="width:100%;display:flex;justify-content:center"></div></main>
+<footer><div class="bar"><i id="pg"></i></div><div class="nav"><button id="pv">← Back</button><span id="ct"></span><button id="nx">Next →</button></div></footer>
+<script>
+var P="https://www.perfect-english-grammar.com/";
+var T=[
+{n:"Present Simple",e:"☀️",c:"#4f46e5",d:"#7c3aed",u:"Habits, routines and facts. (Hábitos, rotinas e fatos.)",f:[["+","I / you / we / they work · he / she / it work<b>s</b>"],["−","<b>don’t</b> / <b>doesn’t</b> + base verb"],["?","<b>Do</b> you work? · <b>Does</b> she work?"]],s:"always · usually · often · never · every day",l:[["Positive 1","present-simple-exercise-1.html"],["Negative 1","present-simple-exercise-3.html"],["Questions","present-simple-exercise-5.html"],["Mixed 1","present-simple-exercise-7.html"]],
+x:[["She ___ in a bank every day.","works","work"],["My brothers ___ coffee.","don’t like;do not like","not / like"],["___ in London?","does your sister live","your sister / live"],["He ___ TV after dinner.","watches","watch"],["We ___ to school on Saturdays.","don’t go;do not go","not / go"],["What time ___?","does the film start","the film / start"],["I ___ up at 6:30 every morning.","get","get"],["My mother ___ English at a school.","teaches","teach"],["They ___ pizza on Fridays.","eat","eat"],["___ Spanish?","do you speak","you / speak"],["The sun ___ in the east.","rises","rise"],["He ___ his homework in the evening.","doesn’t do;does not do","not / do"],["Our teacher ___ coffee in class.","doesn’t drink;does not drink","not / drink"],["How often ___ to the gym?","do you go","you / go"],["She ___ to music when she studies.","listens","listen"],["It ___ a lot in winter here.","rains","rain"],["My dad ___ to work by bus.","goes","go"],["___ the guitar?","does Tom play","Tom / play"],["We ___ lunch at home.","have","have"],["The shop ___ at 9 a.m.","opens","open"]]},
+{n:"Present Simple – to be",e:"🙋",c:"#0ea5e9",d:"#2563eb",u:"Identity, age, nationality, feelings and place. (Identidade, idade, nacionalidade, sentimentos e lugar.)",f:[["+","I <b>am</b> · he / she / it <b>is</b> · you / we / they <b>are</b>"],["−","I <b>am not</b> · <b>isn’t</b> · <b>aren’t</b>"],["?","<b>Am</b> I? · <b>Is</b> she? · <b>Are</b> you?"]],s:"No do / does with the verb be!",l:[["Positive","present-simple-exercise-11.html"],["Negative","present-simple-exercise-10.html"],["Questions","present-simple-exercise-12.html"],["Mixed 1","present-simple-exercise-14.html"]],
+x:[["I ___ a teacher.","am","be"],["My parents ___ from Brazil.","are","be"],["___ she your sister?","is","be"],["It ___ cold today.","is","be"],["Where ___ you from?","are","be"],["He ___ tired. (negative)","isn’t;is not","be"],["We ___ students.","are","be"],["___ I late?","am","be"],["The kids ___ at school now.","are","be"],["She ___ twenty-five years old.","is","be"],["They ___ happy. (negative)","aren’t;are not","be"],["My name ___ Ava.","is","be"],["___ your brothers at home?","are","be"],["I ___ hungry. (negative)","am not","be"],["This pizza ___ delicious.","is","be"],["What ___ your phone number?","is","be"],["You ___ very kind.","are","be"],["___ it a big city?","is","be"],["My keys ___ on the table.","are","be"],["She ___ a doctor. (negative)","isn’t;is not","be"]]},
+{n:"Past Simple",e:"⏪",c:"#f97316",d:"#ef4444",u:"Finished actions in the past. (Ações terminadas no passado.)",f:[["+","verb + <b>-ed</b> (worked) · irregular: go → <b>went</b>"],["−","<b>didn’t</b> + base verb"],["?","<b>Did</b> + subject + base verb?"]],s:"yesterday · last night · two days ago · in 2019",l:[["Irregular verbs","irregular-verbs-exercise-1.html"],["Negative","past-simple-exercise-4.html"],["Questions","past-simple-exercise-5.html"],["Mixed 1","past-simple-exercise-7.html"]],
+x:[["I ___ to the beach yesterday.","went","go"],["She ___ me last night.","didn’t call;did not call","not / call"],["___ the match on Friday?","did they watch","they / watch"],["We ___ a new car last year.","bought","buy"],["He ___ hard for the test.","studied","study"],["What ___ for lunch?","did you eat","you / eat"],["They ___ in Rome two years ago.","lived","live"],["I ___ my keys this morning.","lost","lose"],["She ___ a beautiful dress.","wore","wear"],["___ you yesterday?","did he call","he / call"],["We ___ the film.","didn’t like;did not like","not / like"],["My friend ___ me a gift.","gave","give"],["I ___ breakfast at 7 a.m.","had","have"],["They ___ to the party.","didn’t come;did not come","not / come"],["Where ___ last summer?","did you go","you / go"],["He ___ the door and left.","closed","close"],["I ___ a long email yesterday.","wrote","write"],["She ___ her phone on the bus.","forgot","forget"],["___ the news?","did you see","you / see"],["We ___ a taxi to the airport.","took","take"]]},
+{n:"Past Simple – to be",e:"🕰️",c:"#14b8a6",d:"#0891b2",u:"Past states, feelings and places. (Estados, sentimentos e lugares no passado.)",f:[["+","I / he / she / it <b>was</b> · you / we / they <b>were</b>"],["−","<b>wasn’t</b> · <b>weren’t</b>"],["?","<b>Was</b> he? · <b>Were</b> you?"]],s:"No did with the verb be!",l:[["Positive / negative","past-simple-exercise-1.html"],["Questions","past-simple-exercise-2.html"],["All forms","past-simple-exercise-3.html"]],
+x:[["I ___ at home last night.","was","be"],["They ___ happy with the result.","were","be"],["___ the hotel expensive?","was","be"],["She ___ at school yesterday. (negative)","wasn’t;was not","be"],["Where ___ you last weekend?","were","be"],["We ___ ready. (negative)","weren’t;were not","be"],["It ___ a great day.","was","be"],["___ your parents at the wedding?","were","be"],["The film ___ boring.","was","be"],["I ___ tired after work.","was","be"],["You ___ very quiet yesterday.","were","be"],["___ he your teacher last year?","was","be"],["The shops ___ closed on Sunday.","were","be"],["My phone ___ in my bag. (negative)","wasn’t;was not","be"],["How ___ the weather yesterday?","was","be"],["We ___ in London in 2019.","were","be"],["___ you at home at 8 p.m.?","were","be"],["She ___ a student in 2015.","was","be"],["They ___ late. (negative)","weren’t;were not","be"],["The test ___ easy.","was","be"]]},
+{n:"Simple Future",e:"🚀",c:"#a855f7",d:"#ec4899",u:"<b>will</b>: decisions now, predictions, promises. <b>going to</b>: plans and things we can see coming.",f:[["will","<b>will</b> + base verb · <b>won’t</b> · Will you…?"],["going to","<b>am / is / are going to</b> + base verb"],["Tip","“I’ll help you!” (now) vs. “I’m going to travel in July.” (plan)"]],s:"tomorrow · next week · soon · I think… · probably",l:[["Future Simple +","simple-future-exercise-1.html"],["Future Simple −","simple-future-exercise-2.html"],["Questions","simple-future-exercise-3.html"],["Mixed forms","future-tenses-form-mixed-exercise-1.html"]],
+x:[["Look at those clouds! It ___.","is going to rain;’s going to rain","rain"],["I’m thirsty. I ___ some water.","will get;’ll get","get"],["We ___ my grandparents next weekend. We’ve already planned it.","are going to visit;’re going to visit","visit"],["I think she ___ the exam.","will pass;’ll pass;is going to pass;’s going to pass","pass"],["He is sick. He ___ to the party. (negative)","won’t come;will not come;isn’t going to come;is not going to come","come"],["I think it ___ sunny tomorrow.","will be;’ll be;is going to be;’s going to be","be"],["I ___ a new job next month. I decided yesterday.","am going to start;’m going to start","start"],["___ me, please?","will you help","you / help"],["She ___ a doctor. It’s her plan.","is going to be;’s going to be","be"],["Don’t worry. I ___ you.","will help;’ll help","help"],["They ___ married in June. The date is fixed.","are going to get;’re going to get","get"],["I think it ___ cold tonight.","will be;’ll be;is going to be;’s going to be","be"],["What ___ tomorrow?","are you going to do","you / do"],["I promise I ___ late. (negative)","won’t be;will not be","be"],["Be careful! You ___!","are going to fall;’re going to fall","fall"],["I don’t want to cook. We ___ pizza tonight.","will have;’ll have","have"],["He ___ his car. He loves it. (negative)","isn’t going to sell;is not going to sell;won’t sell;will not sell","sell"],["I think people ___ electric cars in 2040.","will drive;’ll drive;are going to drive;’re going to drive","drive"],["My sister ___ a baby in May. The doctor told her.","is going to have;’s going to have","have"],["___ tomorrow?","will it rain;is it going to rain","it / rain"]]},
+{n:"Present Perfect",e:"🎯",c:"#22c55e",d:"#059669",u:"Experiences, recent results and unfinished time. (Experiências, resultados recentes e tempo que continua.)",f:[["+","<b>have / has</b> + past participle"],["−","<b>haven’t / hasn’t</b> + past participle"],["?","<b>Have</b> you…? · <b>Has</b> she…?"]],s:"ever · never · already · yet · just · since · for",l:[["Positive","present-perfect-exercise-1.html"],["Negative","present-perfect-exercise-2.html"],["Questions","present-perfect-exercise-3.html"],["Past Simple or PP?","past-simple-present-perfect-1.html"]],
+x:[["I ___ Paris three times.","have visited;’ve visited","visit"],["She ___ her homework yet.","hasn’t finished;has not finished","not / finish"],["___ sushi?","have you ever eaten","you / ever / eat"],["He ___ here since 2020.","has lived;’s lived","live"],["They ___.","have just arrived;’ve just arrived","just / arrive"],["We ___ that movie.","have seen;’ve seen","see"],["She ___ in a plane.","has never flown;’s never flown","never / fly"],["I ___ my keys.","have lost;’ve lost","lose"],["___ the report?","has he finished","he / finish"],["They ___ married for ten years.","have been;’ve been","be"],["I ___ lunch already.","have eaten;’ve eaten","eat"],["We ___ to Japan before. (negative)","haven’t been;have not been","not / be"],["How long ___ her?","have you known","you / know"],["He ___ his phone.","has broken;’s broken","break"],["She ___ three books this month.","has read;’s read","read"],["I ___ my English homework yet. (negative)","haven’t done;have not done","not / do"],["___ a famous person?","have they ever met","they / ever / meet"],["It ___ a lot this week.","has rained;’s rained","rain"],["My brother ___ for this company for five years.","has worked;’s worked","work"],["We ___ our tickets.","have just bought;’ve just bought","just / buy"]]}
+];
+var S=[{t:-1}];
+T.forEach(function(d,i){S.push({t:i,k:"r"});for(var j=0;j<4;j++)S.push({t:i,k:"p",j:j})});
+var cur=0,app=document.getElementById("app");
+function norm(s){return s.toLowerCase().replace(/'/g,"’").replace(/\s+/g," ").trim()}
+function render(){
+ var s=S[cur],d=T[s.t],h="";
+ document.body.style.setProperty("--c",d?d.c:"#4f46e5");document.body.style.setProperty("--d",d?d.d:"#ec4899");
+ if(!d){
+  h='<div class="slide"><div class="top"><span class="tag">English Review</span><span class="pill">6 tenses · 120 sentences</span></div><div class="body"><h1>Verb Tenses Review</h1><p class="use">Prepared for Ava. Pick a tense or press Next.</p><div class="tiles">';
+  T.forEach(function(x,i){h+='<button class="tile" style="--c:'+x.c+';--d:'+x.d+'" onclick="jump('+i+')">'+x.e+' '+x.n+'<small>20 sentences</small></button>'});
+  h+='</div></div></div>';
+ }else if(s.k==="r"){
+  h='<div class="slide"><div class="top"><span class="tag">'+d.e+' '+d.n+'</span><span class="pill">Rule</span></div><div class="body"><h2>'+d.n+'</h2><p class="use">'+d.u+'</p><div class="forms">';
+  d.f.forEach(function(f){h+='<div class="row"><b class="k">'+f[0]+'</b><span>'+f[1]+'</span></div>'});
+  h+='</div><div class="chips"><span class="chip s">Signal words</span><span class="chip">'+d.s+'</span></div></div></div>';
+ }else{
+  h='<div class="slide"><div class="top"><span class="tag">'+d.e+' '+d.n+'</span><span class="pill">Practice '+(s.j+1)+' / 4</span></div><div class="body"><ol>';
+  d.x.slice(s.j*5,s.j*5+5).forEach(function(e,k){
+   var p=e[0].split("___"),w=Math.max(7,e[1].split(";")[0].length+2);
+   h+='<li><span class="n">'+(s.j*5+k+1)+'</span><span>'+p[0]+'</span><input data-a="'+e[1]+'" style="width:'+w+'ch" autocomplete="off" autocapitalize="off" spellcheck="false"><span>'+p[1]+'</span><span class="h">'+e[2]+'</span><span class="a"></span></li>';
+  });
+  h+='</ol><div class="act"><button onclick="chk()">Check</button><button class="s" onclick="rev()">Show answers</button><button class="s" onclick="rst()">Reset</button><span class="sc"></span></div>';
+  if(s.j===3){h+='<div class="lk"><span class="chip s">More practice on Perfect English Grammar</span><br>';d.l.forEach(function(l){h+='<a href="'+P+l[1]+'" target="_blank" rel="noopener noreferrer">'+l[0]+'</a>'});h+='</div>'}
+  h+='</div></div>';
+ }
+ app.innerHTML=h;
+ document.getElementById("pg").style.width=(cur/(S.length-1)*100)+"%";
+ document.getElementById("ct").textContent=(cur+1)+" / "+S.length;
+ document.getElementById("pv").disabled=cur===0;document.getElementById("nx").disabled=cur===S.length-1;
+}
+function go(n){if(n>=0&&n<S.length){cur=n;render()}}
+function jump(i){for(var n=0;n<S.length;n++)if(S[n].t===i){go(n);return}}
+function chk(){var n=0,t=0;app.querySelectorAll("input").forEach(function(i){t++;var ok=i.dataset.a.split(";").map(norm).indexOf(norm(i.value))>-1;i.className=ok?"ok":"bad";if(ok)n++});app.querySelector(".sc").textContent=n+" / "+t+(n===t?" 🎉":"")}
+function rev(){app.querySelectorAll("li").forEach(function(l){l.querySelector(".a").textContent="→ "+l.querySelector("input").dataset.a.split(";")[0]})}
+function rst(){app.querySelectorAll("input").forEach(function(i){i.value="";i.className=""});app.querySelectorAll(".a").forEach(function(a){a.textContent=""});app.querySelector(".sc").textContent=""}
+document.getElementById("pv").onclick=function(){go(cur-1)};
+document.getElementById("nx").onclick=function(){go(cur+1)};
+document.addEventListener("keydown",function(e){if(e.target.tagName==="INPUT"){if(e.key==="Enter")chk();return}if(e.key==="ArrowRight")go(cur+1);if(e.key==="ArrowLeft")go(cur-1)});
+render();
+</script>
+</body>
+</html>
